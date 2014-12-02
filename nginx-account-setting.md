@@ -1,5 +1,5 @@
 Say, if we have a web application named "bigidea", and nginx is running by  
-user 'www-data', whose group is 'www-data', and all the web applications 
+user 'www-data' (defined in nginx.conf), whose group is 'www-data', and all the web applications 
 are put in '/srv/www', whose owner is 'www-data', and the group has the read
 permission
 
