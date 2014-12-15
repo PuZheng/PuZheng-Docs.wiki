@@ -1,6 +1,6 @@
-模块， 而不是脚本是require.js的核心概念。
-require.js根据代码中指定的依赖(通过define依赖)去加载模块，
-１. 如果这个模块已经被注册，即如下面的代码:
+模块， 而不是脚本是require.js的核心概念。require.js根据代码中指定的依赖(通过define依赖)去加载模块，
+
+１. 如果这个模块已经被**注册**，即如下面的代码:
 
 ```javascript
 define("moduleName", ['dep1', 'dep2'], function () {
@@ -8,9 +8,9 @@ define("moduleName", ['dep1', 'dep2'], function () {
     return exportedObj;
 });
 ```
-已经被浏览器执行加载过。 那么去执行define函数的第三个参数，去取得exportedObj.
+已经被浏览器执行加载过。 那么去执行define函数的第三个参数，去取得exportedObj. 这一步称之为**导入**。
 
-２. 如果这个模块没有被加载过，根据require.config.path，去异步加载模块所对应的
+２. 如果这个模块没有被注册过，根据require.config.path，去异步加载模块所对应的
 脚本，注册模块， 并且去执行define函数的第三个参数，这就是AMD本身的含义。
 这里有个例外， 就是那些不支持AMD的模块， 比如很多jquery的插件， 若shim过了，
 require.js会异步加载其依赖模块， 并且将指定的名称export出来。例如：
