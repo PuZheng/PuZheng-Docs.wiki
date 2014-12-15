@@ -22,7 +22,7 @@ class Person(object):
 PUT /site1/person/1/age=55?__verbose__=1
 PUT /site2/person/1/age=55?__verbose__=1
 ```
-*__verbose__*参数请参考附属建议。
+*\_\_verbose\_\_*参数请参考附属建议。
 如果这两个接口返回的数据相同，　那么就可以判定这两个接口语义上是兼容的, 而不单单是语法兼容。
 
 
@@ -62,7 +62,7 @@ GET /person-list?sortBy=email&field=name,favoriteColor
 ```JSON
 PUT /person/1?age=55&__verbose__=1
 ```
-这里的*__verbose__*就是该特殊参数。　
+这里的*\_\_verbose\_\_*就是该特殊参数。　
 返回的数据可以为
 ```JSON
 {
