@@ -13,7 +13,8 @@ class Person(object):
 
 ## 遵守RESTFUL风格
 
-## 除了POST操作, 尽量保证接口幂等，幂等参考[idempotence-in-http](http://evertpot.com/idempotence-in-http).　
+## 除了POST操作, 尽量保证接口幂等
+幂等参考[idempotence-in-http](http://evertpot.com/idempotence-in-http).　
 这一条其实是RESTFUL中要求的， 但是因为极其重要，而且不被人重视，所以单独拿出来说明。
 只有实现了这一条，才能验证两个接口在语义上的兼容性。比如：
 
