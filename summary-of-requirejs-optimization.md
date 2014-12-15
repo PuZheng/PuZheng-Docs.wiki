@@ -1,4 +1,4 @@
-请先看<analysis-of-requirejs>, 对require.js的工作原理有个初步了解。
+请先看[require.js原理分析](analysis-of-requirejs), 对require.js的工作原理有个初步了解。
 
 首先，require.js的压缩不是变魔术， 它只是在require.js的AMD的框架下， 尽量减少
 网络请求，其背后的原理仅仅是， 将多个module注册在一个压缩后的文件里面。这样就
@@ -140,5 +140,4 @@ AMD， backbone注册成了require.js的模块， 除非backbone被调用， Bac
     # backgrid.js
 
 这样backgrid就能找到Backbone了
-
 
