@@ -9,7 +9,7 @@ $ gunicorn myapp:app -b ip:port
 
 then configure nginx to add a site:
 
-```json
+```
 
 # only need when load balancing
 upstream myapp_server {
