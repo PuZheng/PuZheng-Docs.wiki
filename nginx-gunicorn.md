@@ -4,16 +4,16 @@ to lay behind nginx (as the load balancer).
 first, let us start gunicorn.
 
 ```bash
-$ gunicorn myapp:app -b <ip>:<port>
+$ gunicorn myapp:app -b ip:port
 ```
 
-then configure nginx add a site:
+then configure nginx to add a site:
 
 ```json
 
 # only need when load balancing
 upstream myapp_server {
-	server <ip>:<port>;
+	server ip:port;
 }
 
 server {
@@ -25,7 +25,7 @@ server {
 		proxy_redirect off;
 		proxy_pass http://myapp_server;
         # if not load balancing
-        # proxy_pass http://<ip>:<port>
+        # proxy_pass http://ip:port
 	}        
 }
 ```
